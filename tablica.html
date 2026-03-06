@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="PL-pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tablica</title>
+</head>
+<body>
+    <h2> Zawartość tablicy:</h2>
+    <div id="wynik"></div>
+    <h2> Nazwisko tablica </h2>
+    <div id="nazwisko"></div>
+    <script>
+        const tablica = [];
+        
+        for (let i = 0; i < 10; i++) {
+            tablica[i] = 10 + i;
+        }
+        
+        let wynik = "";
+        for (let i = 0; i < tablica.length; i++) {
+            wynik += tablica[i] + " ";
+        }
+        document.getElementById("wynik").innerHTML = 
+        wynik;
+        const tablica1 = [];
+        tablica1[0]= "a";
+        tablica1[1]= "l";
+        tablica1[2]= "a";
+        tablica1[3]= "h";
+        tablica1[4]= "c";
+        tablica1[5]= "o";
+        tablica1[6]= "r";
+        tablica1[7]= "G";
+        let nazwisko = "";
+        document.getElementById("nazwisko").innerHTML = tablica1[0] + tablica1[1] + tablica1[2] + tablica1[3] + tablica1[4] + tablica1[5] + tablica1[6] + tablica1[7];
+    </script>
+</body>
+</html>
