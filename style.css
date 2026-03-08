@@ -1,0 +1,62 @@
+body {
+  font-family: Garamond;
+}
+.header {
+  display: flex;
+  flex: space-around;
+  text-align: justify;
+  background-color: Olive;
+}
+.linki {
+  width: 75%;
+  height: 110px;
+  color: LightGrey;
+  font-size:150%;
+  height: 110px;
+  margin: 30px;
+}
+.linia {
+  text-decoration: line-through;
+}
+.logo {
+  width: 25%;
+  height: 110px;
+}
+.ma1 {
+    text-align: center;
+    background-color: saddlebrown;
+    padding: 30px;
+    color: white;
+    letter-spacing: 12px;
+}
+.ma2 {
+    background-color: wheat;
+    text-align: center;
+    height: 450px;
+    font-size: 150%;
+    display: flex;
+}
+.lewa {
+  width: 50%;
+  text-align: center;
+}
+.prawa {
+  width: 50%;
+}
+.footer {
+    background-color: saddlebrown;
+    text-align: center;
+    padding: 30px;
+}
+.he1 {
+    color: white;
+    padding: 50px;
+}
+.he2 {
+    display: flex;
+    justify-content: end;
+}
+.skrypt {
+  position: absolute;
+  right: 20px;
+}
